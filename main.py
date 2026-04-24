@@ -1,5 +1,6 @@
 import os
 import time
+import msvcrt
 import subprocess
 import requests
 from selenium import webdriver
@@ -222,3 +223,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+    print("\nPress any key to exit...")
+    msvcrt.getch()
